@@ -1,0 +1,11 @@
+{
+  "name": "replit-claude-project",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node index.js",
+    "claude": "CLAUDE_CONFIG_DIR=/home/runner/workspace/.claude-user npx claude"
+  },
+  "devDependencies": {
+    "@anthropic-ai/claude-code": "latest"
+  }
+}
